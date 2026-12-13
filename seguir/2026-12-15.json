@@ -1,0 +1,13 @@
+{"semana": "15 al 21 de diciembre", "por_dia": 12, "dias": [
+ {"dia": "Martes 15", "rubro": "Veterinarias", "zona": "Bernal", "busquedas": ["veterinaria bernal", "pet shop bernal"],
+  "semillas": [["Veterinaria Animal Vet Bernal","https://agendapro.com/mp/ar/pl/veterinaria-animal-vet-dr-axel-gutis/442512"],["M A P A veterinaria Bernal","https://agendapro.com/mp/ar/pl/m-a-p-a/458477"]]},
+ {"dia": "Miércoles 16", "rubro": "Institutos y colegios", "zona": "Quilmes Oeste", "busquedas": ["instituto de ingles quilmes oeste", "instituto quilmes oeste", "apoyo escolar quilmes oeste"], "semillas": []},
+ {"dia": "Jueves 17", "rubro": "Peluquerías y estética", "zona": "Lanús", "busquedas": ["peluqueria lanus", "estetica lanus", "barberia lanus"],
+  "semillas": [["Pico Professional Cuts Lanús","https://www.fresha.com/a/pico-professional-cuts-lanus-general-pico-2182-fd0bjqcv"]]},
+ {"dia": "Viernes 18", "rubro": "Mueblerías", "zona": "Berazategui", "busquedas": ["muebleria berazategui", "muebles a medida berazategui"], "semillas": []},
+ {"dia": "Sábado 19", "rubro": "Corralones y materiales", "zona": "Florencio Varela", "busquedas": ["corralon florencio varela", "materiales de construccion florencio varela"], "semillas": []},
+ {"dia": "Domingo 20", "rubro": "Inmobiliarias", "zona": "Lomas de Zamora", "busquedas": ["inmobiliaria lomas de zamora", "propiedades lomas de zamora"],
+  "semillas": [["Baron Inmobiliaria Lomas","https://www.argenprop.com/baron-inmobiliaria"],["Arques Negocios Inmobiliarios","https://www.argenprop.com/arques-negocios-inmobiliarios"],["Trujillo Propiedades Lomas","https://www.argenprop.com/trujillo-propiedades"],["Amadeo Propiedades","https://www.argenprop.com/amadeo-propiedades"],["Diana Cabrera Propiedades","https://www.argenprop.com/diana-cabrera-propiedades"]]},
+ {"dia": "Lunes 21", "rubro": "Ópticas", "zona": "Avellaneda", "busquedas": ["optica avellaneda", "anteojos avellaneda"],
+  "semillas": [["Óptica Itatí Avellaneda","https://www.doctoraliar.com/clinicas/optica-itati"],["Cornealent Avellaneda","https://www.doctoraliar.com/clinicas/cornealent-avellaneda"]]}
+]}
